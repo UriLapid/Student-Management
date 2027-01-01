@@ -1,0 +1,21 @@
+body {
+    font-family: Inter, arial, sans-serif;
+    background-image: url('./assets/classroom.jpg');
+    background-size: cover;
+    margin: 0;
+}
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: auto;
+    margin-right: auto;
+    width: 1600px;
+    max-width: 1600px;
+    height: max-content;
+    min-height: 100vh;
+    background-color: #a7835bdd;
+}
